@@ -57,12 +57,11 @@
       h += '<section class="card2"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px"><b>☁️ Your storage: ' + size(info.mine) + " of " + size(info.person_limit) + "</b>" +
         '<span style="color:var(--soft);font-size:.86rem">' + info.files + " files" + (info.extra_gb ? " · " + info.extra_gb + " GB bought" : "") + "</span></div>" +
         '<div style="height:10px;border-radius:999px;background:var(--tool);overflow:hidden;margin:8px 0"><div style="height:100%;width:' + pct.toFixed(1) + "%;background:" + (pct > 90 ? "#dc2626" : pct > 70 ? "#f59e0b" : "var(--a1)") + '"></div></div>' +
-        '<p style="color:var(--soft);font-size:.84rem;margin:0">The whole Launchpad has ' + size(info.limit) + " (1 GB for each of the " + info.people + " people, plus storage people have bought), and " + size(info.used) + " is used.</p>" +
+        '<p style="color:var(--soft);font-size:.84rem;margin:0">The whole Launchpad shares ' + size(info.limit) + " for everyone's files, and " + size(info.used) + " is used.</p>" +
         (info.video_share ? '<p style="font-size:.86rem;margin:8px 0 0">🎬 Videos have their own space: yours use <b>' + size(info.videos || 0) + "</b> of your " + size(info.video_share) + " share, out of " + size(info.video_limit) + " for the whole Launchpad (" + size(info.video_used || 0) + " used). Videos are up to 30 minutes, in 720p.</p>" : "") +
         (bill ? '<p style="font-size:.9rem;margin:10px 0 0">' + (bill.exempt ? "💰 Pay as you go: your files are free (you're a Launchpad admin)."
           : "💰 Pay as you go: a file is free for its first 48 hours, then has a grace period (a day and a half, or 2 days at the weekend), then costs " + bill.cost + "p a day. School holidays are free" + (bill["break"] ? " - it's " + esc(bill["break"]) + " now" : "") + ".<br>Your files cost <b>" + perDay + "p a day</b> and you have <b>" + bill.pence + "p</b>. A file that can't be paid for is locked until it's paid for - it can't be opened or downloaded, but nothing is deleted.") + "</p>" : "") +
-        '<div class="buy"><button type="button" class="of-btn" id="buyBtn"' + ((info.extra_gb || 0) >= (info.extra_max != null ? info.extra_max : 20) ? " disabled" : "") + ">➕ Buy 1 GB more - 25 Launchpad Pounds</button>" +
-        '<span style="color:var(--soft);font-size:.86rem">You have ' + (info.pounds || 0) + " Pounds. It's yours for good (up to " + (info.extra_max != null ? info.extra_max : 20) + " GB extra" + ((info.extra_gb || 0) >= (info.extra_max != null ? info.extra_max : 20) ? " - you've got the most anyone can have" : "") + ").</span></div></section>";
+        "</section>";
     }
     h += '<div class="upbar"><button type="button" class="of-btn" id="upBtn">⬆ Upload files</button><span>Pictures, documents, audio, code and more - up to 25 MB each. Only you can see them, unless you make a share link.</span></div>' +
       '<input type="file" id="upIn" multiple hidden>';
