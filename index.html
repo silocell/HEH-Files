@@ -45,6 +45,11 @@ h1{font-size:1.6rem;margin:4px 0 4px}
 .row .acts button:hover,.row .acts a:hover{border-color:var(--a1)}
 .row .acts .pay{background:var(--a1);border-color:var(--a1);color:#fff}
 .empty{color:var(--soft);text-align:center;padding:30px}
+.upbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
+.upbar span{color:var(--soft);font-size:.86rem;flex:1;min-width:200px}
+.row .ic .thumb{width:40px;height:40px;object-fit:cover;border-radius:8px;display:block;background:var(--tool)}
+.drop{display:none;border:2px dashed var(--a1);border-radius:16px;padding:26px;text-align:center;font-weight:700;color:var(--a1);margin-bottom:10px}
+body.dragging .drop{display:block}
 .signin{text-align:center;padding:60px 10px}
 @media (max-width:640px){ .row{flex-wrap:wrap} .row .acts{width:100%;justify-content:flex-end} }
 </style>
@@ -65,6 +70,6 @@ h1{font-size:1.6rem;margin:4px 0 4px}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.0/dist/umd/supabase.js"></script>
 <script src="/auth-store.js?b=20261026a"></script>
 <script src="https://suite.civilinitiatives.org/office/office.js?b=20261111e"></script>
-<script src="/files.js?b=20261112a"></script>
+<script src="/files.js?b=20261113a"></script>
 </body>
 </html>
