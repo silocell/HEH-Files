@@ -8,14 +8,14 @@
 <meta name="referrer" content="no-referrer">
 <title>Shared file - Launchpad</title>
 <link rel="icon" type="image/png" href="/favicon.png">
-<meta name="theme-color" content="#4f46e5">
+<meta name="theme-color" content="#5F6ECC">
 <script>
 try{ var m = document.cookie.match(/(?:^|; )hl_theme=(dark|light|system)/), t = m ? m[1] : JSON.parse(localStorage.getItem("hl.theme"));
      if(t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); }catch(e){}
 </script>
 <link rel="stylesheet" href="https://suite.civilinitiatives.org/office/office.css?b=20261109c">
 <style>
-:root{--a1:#4f46e5}
+:root{--a1:#5F6ECC}
 body{overflow:auto;display:block}
 .top{position:sticky;top:0}
 .top .brand.lp img{width:30px;height:30px;border-radius:9px;display:block;box-shadow:0 1px 4px rgba(0,0,0,.25)}
@@ -36,6 +36,7 @@ h1{font-size:1.4rem;margin:4px 0 2px;overflow-wrap:anywhere}
 .empty{color:var(--soft);text-align:center;padding:40px 10px}
 </style>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <header class="top">
@@ -43,7 +44,7 @@ h1{font-size:1.4rem;margin:4px 0 2px;overflow-wrap:anywhere}
   <span class="status" id="status" aria-live="polite"></span>
   <span class="sp"></span>
   <button class="tbtn" id="themeBtn" type="button"></button>
-  <a class="tbtn mine" href="/">🗂<span class="lbl"> My Files</span></a>
+  <a class="tbtn mine" href="/"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7a1.5 1.5 0 0 1 1.5-1.5h4.5l2 2H19A1.5 1.5 0 0 1 20.5 9v9a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18z"/></svg><span class="lbl"> My Files</span></a>
 </header>
 <main id="main"><p class="empty">Loading…</p></main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.0/dist/umd/supabase.js"></script>

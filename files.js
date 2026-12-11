@@ -56,7 +56,7 @@
       var pct = Math.min(100, info.mine / Math.max(1, info.person_limit) * 100);
       h += '<section class="card2"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px"><b>☁️ Your storage: ' + size(info.mine) + " of " + size(info.person_limit) + "</b>" +
         '<span style="color:var(--soft);font-size:.86rem">' + info.files + " files" + (info.extra_gb ? " · " + info.extra_gb + " GB bought" : "") + "</span></div>" +
-        '<div style="height:10px;border-radius:999px;background:var(--tool);overflow:hidden;margin:8px 0"><div style="height:100%;width:' + pct.toFixed(1) + "%;background:" + (pct > 90 ? "#dc2626" : pct > 70 ? "#f59e0b" : "var(--a1)") + '"></div></div>' +
+        '<div style="height:10px;border-radius:999px;background:var(--tool);overflow:hidden;margin:8px 0"><div style="height:100%;width:' + pct.toFixed(1) + "%;background:" + (pct > 90 ? "#D4442E" : pct > 70 ? "#E6941A" : "var(--a1)") + '"></div></div>' +
         '<p style="color:var(--soft);font-size:.84rem;margin:0">The whole Launchpad shares ' + size(info.limit) + " for everyone's files, and " + size(info.used) + " is used.</p>" +
         (info.video_share ? '<p style="font-size:.86rem;margin:8px 0 0">🎬 Videos have their own space: yours use <b>' + size(info.videos || 0) + "</b> of your " + size(info.video_share) + " share, out of " + size(info.video_limit) + " for the whole Launchpad (" + size(info.video_used || 0) + " used). Videos are up to 30 minutes, in 720p.</p>" : "") +
         (bill ? '<p style="font-size:.9rem;margin:10px 0 0">' + (bill.exempt ? "💰 Pay as you go: your files are free (you're a Launchpad admin)."
